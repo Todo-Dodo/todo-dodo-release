@@ -11,6 +11,10 @@ disclose it.
 the next publish overwrites it, so do not hand-edit that file. The README is
 maintained by hand.
 
+You may share unchanged copies of the Todo-Dodo downloads with anyone, free of charge.
+
+[How Todo-Dodo encrypts sync files](ENCRYPTION.md)
+
 ## Layout
 
 The repository holds **only the channel manifests**. Every binary lives on a
