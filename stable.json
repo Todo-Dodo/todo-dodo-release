@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0-rc2",
-  "notes": "Todo-Dodo 1.0.0-rc2",
-  "pub_date": "2026-12-20T02:39:02.315Z",
+  "version": "1.0.0",
+  "notes": "Todo-Dodo 1.0.0",
+  "pub_date": "2026-12-29T15:55:24.477Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMnkzQkw0N2FKeWxTYjJDTGVoZVhNQiswTjkwd2dPZVR3YW5yc2M2ak5jeENWTTNIRGxUSTZlK2F0bzVxUXVmSFhvVmRaQ3pKRmtpSTB4dGVyWlpoejZhOG5sazV2eUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQxNjY3CWZpbGU6VG9kby1Eb2RvLmFwcC50YXIuZ3oKN1FQNEFZUGpBTldJU0lrdW9Ba2EvRzZ0U1l6SnBpU1BHWlRxQVVTRWEyQjIvbmYwc05BMytlZGlPRUhZcTRtU3ZlYjhtb0JUMjZmK1gxVFNhM25zQkE9PQo=",
-      "url": "https://github.com/Todo-Dodo/todo-dodo-release/releases/download/v1.0.0-rc2/Todo-Dodo.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMnkzQkw0N2FKeXBHOWJXWEoxdlpycXR0MjJhWDg5VEVWVC9sKzE1WVY0aXVIM1BjTy9ZRHR6MllFQ1N2V1J4TWxwOTUvN3F5cjdkd2g1c09zbitkS0QzYTNUOFlFR1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAzMjgzCWZpbGU6VG9kby1Eb2RvLmFwcC50YXIuZ3oKT0kxVk1zbzFsZTZld1V1WEliUU5aOFk0R2s5SnNvZkE2dC9BLzNVVUhTYnRTc04rcWZXeVo0WG1HbEpZVVBWbWhFTGtVakxrMVRSS0NJekFvSEsvRHc9PQo=",
+      "url": "https://github.com/Todo-Dodo/todo-dodo-release/releases/download/v1.0.0/Todo-Dodo.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMnkzQkw0N2FKeWxTYjJDTGVoZVhNQiswTjkwd2dPZVR3YW5yc2M2ak5jeENWTTNIRGxUSTZlK2F0bzVxUXVmSFhvVmRaQ3pKRmtpSTB4dGVyWlpoejZhOG5sazV2eUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQxNjY3CWZpbGU6VG9kby1Eb2RvLmFwcC50YXIuZ3oKN1FQNEFZUGpBTldJU0lrdW9Ba2EvRzZ0U1l6SnBpU1BHWlRxQVVTRWEyQjIvbmYwc05BMytlZGlPRUhZcTRtU3ZlYjhtb0JUMjZmK1gxVFNhM25zQkE9PQo=",
-      "url": "https://github.com/Todo-Dodo/todo-dodo-release/releases/download/v1.0.0-rc2/Todo-Dodo.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMnkzQkw0N2FKeXBHOWJXWEoxdlpycXR0MjJhWDg5VEVWVC9sKzE1WVY0aXVIM1BjTy9ZRHR6MllFQ1N2V1J4TWxwOTUvN3F5cjdkd2g1c09zbitkS0QzYTNUOFlFR1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAzMjgzCWZpbGU6VG9kby1Eb2RvLmFwcC50YXIuZ3oKT0kxVk1zbzFsZTZld1V1WEliUU5aOFk0R2s5SnNvZkE2dC9BLzNVVUhTYnRTc04rcWZXeVo0WG1HbEpZVVBWbWhFTGtVakxrMVRSS0NJekFvSEsvRHc9PQo=",
+      "url": "https://github.com/Todo-Dodo/todo-dodo-release/releases/download/v1.0.0/Todo-Dodo.app.tar.gz"
     }
   }
 }
