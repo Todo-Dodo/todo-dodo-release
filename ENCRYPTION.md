@@ -1,6 +1,6 @@
 # How Todo-Dodo encrypts sync files
 
-End-to-end encryption is optional. Your device makes a random 240-bit key. We never receive it.
+End-to-end encryption is optional. Todo-Dodo does not offer it on devices in a French time zone. Your device makes a random 240-bit key. We never receive it.
 
 **Sync file.** A file starts with a 48-byte header, which is not encrypted: the text `DODOYDB2`, the write time (8 bytes), a
 key id (8 bytes), the time the key was made (8 bytes) and a random salt (16 bytes). Numbers are
